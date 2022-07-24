@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/raspi4bp.png)
 
-### Initial GitHub release v1.0.0, August 1, 2022 ###
+Initial GitHub release v1.0.0, August 1, 2022
 
 ## 1. Overview ##
 
