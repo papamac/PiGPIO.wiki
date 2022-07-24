@@ -1,7 +1,8 @@
-Raspberry Pi Headless Configuration Recipe
-==================================
-####Raspberry Pi OS Full 2021-10-30 (based on Debian bullseye)
-####December 24, 2021
+# Raspberry Pi Headless Configuration Recipe #
+
+#### Raspberry Pi OS Full 2021-10-30 (based on Debian bullseye) ####
+
+December 24, 2021
 
 Install and configure Raspberry Pi OS:
 -----------------------------------------------------------------------------------
