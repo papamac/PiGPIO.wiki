@@ -1,6 +1,8 @@
 ![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/raspi4bp.png)
 
-## Raspberry Pi General Purpose Input/Output for indigo ##
+### Initial GitHub release v1.0.0, August 1, 2022 ###
+
+## 1. Overview ##
 
 Raspberry Pi is a powerful credit card sized computer with extensive General
 Purpose Input/Output (GPIO) capabilities that make it an ideal addition to an
