@@ -1,11 +1,9 @@
 # Raspberry Pi Headless Configuration Recipe #
 
 #### Raspberry Pi OS Full 2021-10-30 (based on Debian bullseye) ####
-
 December 24, 2021
 
-Install and configure Raspberry Pi OS:
------------------------------------------------------------------------------------
+## Install and configure Raspberry Pi OS ##
 
 1. Configure the Raspberry Pi Imager for headless operation:
  * Download the latest Raspberry Pi Imager (currently v1.6.2) from the Raspberry Pi web site and install it on the Mac.
@@ -76,8 +74,8 @@ Install and configure Raspberry Pi OS:
  * Moving to the Localisation tab, set the Locale, Timezone, Keyboard, and Wifi Country.
  * Select OK and then Yes when prompted to reboot.
 
-Configure local options:
------------------------------------------------------------------------------------
+## Configure local options ##
+
 1. Install the afp server, printer software, comm, stress testing tools, et al:
  * Open a terminal window in the pi home directory.
  * **sudo apt install automake netatalk hplip-gui telnet ttf-mscorefonts-installer**
@@ -107,8 +105,8 @@ Configure local options:
 6. Reboot to enable bash-scripts:
  * **reboot**
 
-Add HP printers and faxes:
------------------------------------------------------------------------------------ 
+## Add HP printers and faxes ##
+
 1. Add Bonjour/avahi-discoverable devices:
  * From the Applications Menu, select Preferences and then HPLIP Toolbox.  A window will pop up with the message “No Installed HP Devices Found.”
  * Click “Setup Device…” and select the “Network/Ethernet/Wireless…” connection type.
