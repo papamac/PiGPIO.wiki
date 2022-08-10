@@ -1,7 +1,5 @@
 ![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/raspi4b.png)
 
-GitHub release v1.0.0, 31 August 2022
-
 ## 1. Overview ##
 
 Raspberry Pi is a powerful credit card sized computer with extensive General

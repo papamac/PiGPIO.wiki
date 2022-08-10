@@ -1,7 +1,6 @@
-# Raspberry Pi Cookbook for Pi GPIO #
+![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/raspi4b.png)
 
-#### Raspberry Pi OS Full 2021-10-30 (based on Debian bullseye) ####
-December 24, 2021
+# Raspberry Pi Cookbook for Pi GPIO #
 
 ## Overview ##
 
@@ -39,12 +38,17 @@ steps will not impact the use of the plugin.
 
 You will need the following items to complete this recipe:
 
-| Requirement                                 | Description                                                                                                                       |
-|---------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| Macintosh computer<br/>for pi configuration | Large display preferred<br/>SD card reader                                                                                        |
-| Raspberry Pi                                | Model 4b (3b+ will work, but display config must be changed)<br/>1 GB RAM or more<br/>Premium microSD card (16 GB or more, U3 and A2 rated) |
-| Local Network                               | Reliable connection between the Mac and the pi<br/>Wired network preferred (1000 Mb/sec)<br/>Wireless OK if faster than 50 Mb/sec |
-| Internet                                    | At least 25 Mb/sec for software downloads                                                                                         |
+| Requirement                                 | Description                                                                                                        |
+|---------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| Macintosh computer<br/>for pi configuration | Large display preferred<br/>SD card reader                                                                         |
+| Raspberry Pi                                | 4 model b with 1 GB RAM or more<br/>microSD card with 16 GB or more, U3 / A2 rated<br/>5V / 3A USB-C power adapter |
+| Local Network                               | Wired network preferred (1000 Mb/sec)<br/>Wireless OK if faster than 50 Mb/sec                                     |
+| Internet                                    | At least 25 Mb/sec for software downloads                                                                          |
+| Hardware Interfaces                         | Raspberry Pi GPIO pins<br/>Pi I/O devices and HATs from above table                                                |
+
+## 1. Select and Configure Hardware Interface Devices
+
+![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/hardware.png)
 
 ## 1. Install and Configure Mac Software ##
 
@@ -111,6 +115,8 @@ You will need the following items to complete this recipe:
     * **sudo apt full-upgrade**
  
 #### 5. Use raspi-config to enable and configure remote access using VNC: ####
+
+![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/raspi-config.png)
 
  * Launch the raspi-config app:
    * **sudo raspi-config**
