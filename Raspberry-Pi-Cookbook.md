@@ -1,42 +1,45 @@
 ![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/raspi4b.png)
 
-# Raspberry Pi Cookbook for Pi GPIO #
+This cookbook contains recipes to configure a Raspberry Pi with the hardware
+and software needed to use the Pi GPIO plugin in your Indigo Home Automation
+System. There are four recipes in the cookbook:
 
-## Overview ##
+1. Select and configure hardware interface devices
+2. Install and configure the Raspberry Pi Imager on the Mac
+3. Install and configure Raspberry Pi OS Lite
+4. Install and configure Raspberry Pi OS
 
-This cookbook contains recipes to configure a Raspberry Pi with the latest OS
-and the pigpio software needed for the Pi GPIO plugin. It utilizes a Mac 
-desktop or laptop computer with a display, but does not require a display on
-the Raspberry Pi. The Pi is said to be "headless" and can be both configured
+Recipes 3 and 4 are mutually exclusive. If you only intend to use the pi with
+the Pi GPIO plugin, recipe 3 provides a simple choice that has no Graphical
+User Interface (GUI) or desktop. If you think that you might want to use the pi
+for additional applications, choose recipe 4. It installls a comprehensive GUI
+and desktop, similar to Mac OS or Windows. It also provides access to more
+optional software. 
+
+The four recipes require a Mac computer with a display, but do not require a
+display on the pi. The pi is said to be "headless" and can be both configured
 and operated in this mode provided that it has a good ethernet/internet
-connection.
+connection. Command line access to the headless pi is done using a secure shell
+(SSH) connection from a Mac Terminal window. GUI access to the headless pi uses
+a Virtual Network Computing (VNC) client on the Mac.
 
-Initially, the headless connection is established using a Secure Shell (SSH)
-connection from a Mac terminal window. After the RaspBerry Pi OS has been
-installed, you will need to access the pi's desktop using Virtual Network
-Computing (VNC), a protocol similar to Screen Sharing on the Mac. The pi has a
-VNC server that is included in Raspberry Pi OS, but you need a VNC client on
-the Mac to connect to the pi's server. Fortunately the REALVNC VNC® Connect
-package for the Mac has a VNC® Viewer application that works with the pi's
-server. The REALVNC VNC® Connect package is a paid product, but the VNC® Viewer
-application can be downloaded for free.
+Each recipe has step-by-step instructions for configuring the pi organized in
+enumerated or bulleted steps. Some steps are simple narratives describing how
+to do something. Some are instructions to click items in GUI windows on the Mac
+or the pi. Many steps require execution of shell commands in a Terminal window.
+By convention all shell commands in this cookbook are preceded by a $ and
+formatted in **bold text**. They may be executed in a Mac's Terminal window
+using SSH or in a pi Terminal window on the VNC pi desktop. Sometimes, it may
+be more convenient to use a Mac SSH because the shell commands can be copied
+from the recipe and then pasted into the Mac Terminal.
 
-This recipe has step-by-step instructions for configuring the pi organized in
-enumerated or bulleted steps. Some steps are instructions to click items in GUI
-windows on the Mac or the pi. Many steps require execution of shell commands
-in a terminal window. By convention all shell commands in this recipe are
-preceded by an $ and formatted in **bold text**. They may be executed in the
-Mac's terminal window using SSH or in the pi's terminal window on the VNC pi
-desktop. Sometimes, it may be more convenient to use Mac SSH because the shell
-commands can be copied from this recipe and then pasted into the Mac terminal.
-
-Some of the steps in this recipe are not needed to run the Pi GPIO plugin.
+Some of the steps in the four recipes are not needed to run the Pi GPIO plugin.
 These are generally steps to create papamac's preferred environment on the pi.
-They are labeled as OPTIONAL and you can choose to use them or not. You can
-also substitute equivalent steps that suit you better. In any case, optional
+They are labeled as [OPTIONAL] and you can choose to use them or not. You can
+also substitute equivalent steps that suit you better. In any case, [OPTIONAL]
 steps will not impact the use of the plugin.
 
-You will need the following items to complete this recipe:
+You will need the following items to complete the recipes:
 
 | Requirement                                 | Description                                                                                                        |
 |---------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
@@ -46,11 +49,20 @@ You will need the following items to complete this recipe:
 | Internet                                    | At least 25 Mb/sec for software downloads                                                                          |
 | Hardware Interfaces                         | Raspberry Pi GPIO pins<br/>Pi I/O devices and HATs from above table                                                |
 
-## 1. Select and Configure Hardware Interface Devices
+## 1. Select and Configure Hardware Interface Devices ##
+
+### 1.1 Select interface devices ###
+
+Review the I/O requirements of your system and compare them with the
+capabilities of the devices and boards in the plugin's
+[supported devices table](https://github.com/papamac/PiGPIO/wiki/Pi-GPIO-Plugin).
+If your requirements can be met with supported boards, choose them first. Check
+the I2C and SPI bus addressing for the boards to make sure that your selections
+can be used together on the same pi.
 
 ![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/hardware.png)
 
-## 1. Install and Configure Mac Software ##
+## 2. Install and Configure Mac Software ##
 
 ### 1.1 Install the RealVNC VNC® Viewer ###
 
@@ -65,7 +77,7 @@ You will need the following items to complete this recipe:
 ![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/imager.png)
 
  * Continue working on the Mac using Safari.
- * Go to the [Raspberry Pi OS](https://raspberrypi.com/software) page.
+ * Go to the [Raspberry Pi Software](https://raspberrypi.com/software) page.
  * Click on "Download for Mac OS" and wait for the download to complete.
  * Double click on the "imager_1.7.1.dmg" file in the Downloads folder.
  * Drag the "Raspberry Pi Imager.app" file into the Applications folder.
@@ -81,7 +93,7 @@ You will need the following items to complete this recipe:
  * Check "Enable telemetry".
  * Click "SAVE".
 
-## Install and configure Raspberry Pi OS ##
+## 3. Install and configure Raspberry Pi OS Lite (64-bit) ##
  
 #### 1. Download the Raspberry Pi OS image to the microSD card ####
 

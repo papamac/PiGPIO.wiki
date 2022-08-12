@@ -16,8 +16,9 @@ GitHub release v1.0.0, 31 August 2022
  | Microchip Technology | [2.7V 4/8-Channel 12-Bit A/D Converters with SPI Serial Interface](http://ww1.microchip.com/downloads/en/devicedoc/21298e.pdf)                                          |
  | Microchip Technology | [18-Bit, Multi-Channel ΔΣ Analog-to-Digital Converter with I2C Interface and On-Board Reference](http://ww1.microchip.com/downloads/en/devicedoc/22088c.pdf)            |
  | Microchip Technology | [8/10/12-Bit, 1/2 Channel Voltage Output Digital-to-Analog Converter with Internal VREF and SPI Interface](https://ww1.microchip.com/downloads/en/DeviceDoc/22244B.pdf) |
+ | Raspberry Pi         | [Forums](https://forums.raspberrypi.com)                                                                                                                                |
  | Raspberry Pi         | [GPIO and the 40-pin Header](https://raspberrypi.com/documentation/computers/os.html#gpio-and-the-40-pin-header)                                                        |
- | Raspberry Pi         | [Raspberry Pi OS](https://raspberrypi.com/software)                                                                                                                     |
+ | Raspberry Pi         | [Software](https://raspberrypi.com/software)                                                                                                                            |
  | REALVNC Software     | [Download VNC® Viewer](https://realvnc.com/en/connect/download/viewer)                                                                                                  |
  | 52Pi                 | [DockerPi 4 Channel Relay HAT](https://wiki.52pi.com/index.php?title=EP-0099)                                                                                           |
 
