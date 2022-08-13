@@ -1,10 +1,10 @@
 ![](https://raw.githubusercontent.com/papamac/PiGPIO/master/files/raspi4b.png)
 
-GitHub release v1.0.0, 31 August 2022
-
+The following table summarizes all external links referenced in this wiki. They
+are alphabetized by category and link.
 
  | Category             | Link                                                                                                                                                                    |
- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+ |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
  | AB Electronics       | [ADC-DAC Pi Zero HAT](https://abelectronics.co.uk/p/74/adc-dac-pi-zero-raspberry-pi-adc-and-dac-expansion-board)                                                        |
  | AB Electronics       | [ADC Differential Pi HAT](https://abelectronics.co.uk/p/65/adc-differential-pi-raspberry-pi-analogue-to-digital-converter)                                              |
  | AB Electronics       | [ADC Pi HAT](https://abelectronics.co.uk/p/69/adc-pi-raspberry-pi-analogue-to-digital-converter)                                                                        |

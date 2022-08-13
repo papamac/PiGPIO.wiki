@@ -4,10 +4,10 @@ This cookbook contains recipes to configure a Raspberry Pi with the hardware
 and software needed to use the Pi GPIO plugin in your Indigo Home Automation
 System. There are four recipes in the cookbook:
 
-1. Select and configure hardware interface devices
-2. Install and configure the Raspberry Pi Imager on the Mac
-3. Install and configure Raspberry Pi OS Lite
-4. Install and configure Raspberry Pi OS
+1. Configure hardware interface devices
+2. Configure the Raspberry Pi Imager on the Mac
+3. Configure Raspberry Pi OS Lite
+4. Configure Raspberry Pi OS
 
 Recipes 3 and 4 are mutually exclusive. If you only intend to use the pi with
 the Pi GPIO plugin, recipe 3 provides a simple choice that has no Graphical
